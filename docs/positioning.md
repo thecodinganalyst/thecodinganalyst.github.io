@@ -1,186 +1,115 @@
-# TheCodingAnalyst positioning
+# TheCodingAnalyst
 
-## Purpose
+## Professional profile
 
-TheCodingAnalyst is a technical personal site for Dennis Cai. It should present a coherent professional identity across software engineering, business analysis, technical delivery and operations rather than reading as a collection of unrelated roles or a blog-only site.
+My background spans software development, business analysis, solution consulting, project delivery and production support. I have worked on both the technical and business sides of systems, which helps me understand not only how software is built, but also why it exists, how people use it and what is required to keep it running reliably.
 
-The primary market category should remain familiar and credible:
+A recurring part of my work has been taking over systems that are difficult to understand: legacy applications, incomplete documentation, unclear processes, fragmented ownership or knowledge that exists mainly with a few people.
 
-> **Software Engineer & Technical Lead**
+I tend to approach these situations by first understanding how the system actually works, documenting what I learn, and then improving it incrementally. Improvements may involve code, architecture, automation, engineering practices, operating procedures or simply making existing knowledge easier for the next person to understand.
 
-The differentiation comes from the type of problems handled and the breadth of ownership across the technology lifecycle.
-
-## Core positioning
-
-### Primary positioning statement
-
-> I specialise in complex systems that are difficult to understand, maintain or change. I combine software engineering and business analysis to discover how they work, document what matters, and introduce practical improvements using proven engineering practices.
-
-### Short homepage statement
-
-> **I turn complex, poorly understood systems into clear, maintainable solutions.**
-
-### Supporting capability line
-
-**Discover & Analyse · Design & Build · Document & Simplify · Operate & Improve**
-
-## Discover → Document → Improve
-
-The recurring working model for the site is:
+## How I work
 
 ### Discover
 
-Understand how a system and its surrounding business processes actually work, especially where documentation is incomplete, ownership is unclear, or important knowledge exists only as tribal knowledge.
+Before changing a system, understand the current behaviour, dependencies, constraints and business processes around it. This often means reading unfamiliar code, tracing integrations, speaking with users and support teams, and reconciling documentation with what the system actually does.
 
 ### Document
 
-Turn discovered knowledge into useful architecture, requirements, process descriptions, decision records and operating knowledge so that understanding is shared rather than retained by individuals.
+Capture useful knowledge as it is discovered. Depending on the situation, this can include architecture diagrams, requirements, process flows, design decisions, runbooks or technical notes.
+
+The goal is to reduce dependence on tribal knowledge and make the system easier for others to work with.
 
 ### Improve
 
-Apply appropriate engineering practices, software design patterns, automation and process improvements to make the system easier to maintain, support and change.
+Once the system is understood, make practical improvements where they provide value. I prefer incremental changes over unnecessary rewrites, applying suitable software engineering practices, design patterns, automation and process improvements to make systems easier to maintain and support.
 
-This approach is intended to be pragmatic rather than a promise to rewrite every legacy system. The value is first to make complexity understandable, then improve the highest-value areas deliberately.
+## Breadth of experience
 
-## Competitive alternatives
+My experience is broader than a single developer or business analyst track. It includes:
 
-The site's positioning should distinguish Dennis from common alternatives such as:
+### Software engineering
 
-- developers who work best when requirements and architecture are already well defined
-- business analysts who can analyse and document problems but do not implement technical solutions
-- consultants who recommend improvements but remain distant from implementation and production support
-- support teams that can keep legacy systems running but do not structurally improve their maintainability
+- hands-on application development
+- Java and Spring-based systems
+- APIs and system integrations
+- automation and application modernisation
+- software design patterns and engineering practices
+- working with legacy code and unfamiliar technology stacks
 
-The site should not frame these alternatives negatively. They are reference points that make the differentiated combination of capabilities easier to understand.
+### Business and solution analysis
 
-## Unique capabilities
-
-### Engineering
-
-- hands-on software development
-- application modernisation
-- APIs, integrations and automation
-- knowledge and practical use of software engineering best practices
-- application of appropriate design patterns rather than ad-hoc implementation
-- ability to work with legacy code and unfamiliar technology stacks
-
-### Analysis
-
-- business analysis and requirements discovery
-- process analysis
-- solution analysis
-- ability to bridge business terminology and technical implementation
-- discovery of undocumented system behaviour and dependencies
+- requirements discovery
+- process and system analysis
+- translating business needs into technical implementation
+- working with stakeholders, users and technical teams
+- identifying undocumented behaviour and dependencies
 
 ### Delivery and governance
 
-- project management and delivery coordination
+- project and delivery coordination
 - stakeholder management
 - vendor management
-- IT procurement and tender experience
-- evaluation of vendor solutions against business and technical requirements
+- IT procurement and tendering
+- evaluating vendor solutions against business and technical requirements
 
-### Operations and commercial context
+### Operations and commercial experience
 
 - IT service management and BAU
 - production support and operational improvement
 - solution consulting
-- customer-facing technical communication
-- sales and marketing support experience
+- customer-facing technical discussions
+- sales and marketing support
 
-### Learning
+## Working with unfamiliar systems
 
-Avoid generic claims such as "fast learner". Demonstrate this capability as:
+I am comfortable learning unfamiliar technologies and business domains independently. Rather than treating this as a separate skill, it is part of how I work: investigate the system, build enough context to make useful decisions, document what matters and continue learning as the work progresses.
 
-> Comfortable entering unfamiliar domains and technologies, rapidly building enough understanding to make sound technical decisions and deliver useful outcomes.
+## Career story
 
-## Value delivered
+My roles have moved between development, business analysis, consulting and operations, but they are connected by the same theme: understanding a problem from both the business and technical sides and helping move it towards a workable solution.
 
-Capabilities should normally be expressed in terms of their resulting value.
+Across different roles, that has meant combinations of:
 
-| Capability | Value |
-| --- | --- |
-| Understand obscure or poorly documented systems | Reduces dependence on tribal knowledge and lowers change risk |
-| Discover and document how systems really work | Creates shared understanding, clearer ownership and better supportability |
-| Software engineering + business analysis | Reduces information loss between business intent and technical implementation |
-| Best practices and design patterns | Improves maintainability, extensibility and engineering consistency |
-| Legacy-system experience | Makes incremental improvement possible without requiring unnecessary rewrites |
-| Self-directed learning | Reduces ramp-up time in unfamiliar technologies and domains |
-| ITSM / BAU experience | Produces solutions that account for operational realities, not only development concerns |
-| Vendor and procurement experience | Supports better evaluation, selection and management of external technology providers |
-| Solution consulting / commercial exposure | Improves communication of technical value to customers and non-technical stakeholders |
+- understanding the business problem
+- analysing an existing system or process
+- designing or contributing to a solution
+- writing software
+- working with internal and external delivery teams
+- supporting systems after they go live
+- improving systems and processes over time
 
-## Best-fit problems
+The Experience page should show this progression through actual work and outcomes rather than trying to force every role into a single job title.
 
-The positioning is strongest for organisations or teams dealing with business-critical systems that are:
+## Site structure
 
-- old or heavily customised
-- poorly documented
-- dependent on a small number of knowledgeable individuals
-- difficult to change safely
-- supported by multiple vendors or teams
-- operationally important but technically neglected
-- affected by unclear processes or ownership
+The site should gradually move from being primarily a blog to a personal technical site with the following areas:
 
-The site should also demonstrate modern engineering work, but the most differentiated story is the ability to create clarity and improvement where technology and business processes have become difficult to understand.
+- **Home** — introduction, selected work, experience highlights and recent writing
+- **Projects** — personal projects and technical case studies
+- **Experience** — professional experience and selected outcomes
+- **Writing** — the existing technical blog and archives
+- **About** — a concise background and working philosophy
 
-## Career narrative
-
-The career should not be described as alternating between developer and business analyst roles. The unifying narrative is increasing breadth across the technology lifecycle:
-
-> Understand the business problem → analyse the system → shape the solution → build or guide implementation → coordinate delivery → support and improve it in production.
-
-Career experience should therefore be presented as evidence across four capability groups:
-
-1. **Software Engineering**
-2. **Business & Solution Analysis**
-3. **Delivery & Governance**
-4. **Operations & Commercial Context**
-
-This framing should be reused by the Experience page and selectively reflected on the homepage and About page.
-
-## Site information architecture
-
-The primary information architecture should be:
-
-- **Home** — positioning, selected capabilities, featured work and recent writing
-- **Projects** — case studies showing problems solved and engineering decisions
-- **Experience** — curated, impact-oriented professional history
-- **Writing** — existing technical blog content and archives
-- **About** — concise personal and professional narrative
-
-### Primary navigation
-
-Use:
+The main navigation should eventually use:
 
 - Projects
 - Experience
 - Writing
 - About
 
-The site title/logo should continue to provide the Home link, so a separate Home navigation item is optional.
+The site title continues to link to Home. Categories and Tags can remain available within Writing without being part of the main navigation.
 
-Categories and Tags remain useful for content discovery but should be secondary navigation within Writing rather than top-level site identity.
+## Content guidelines
 
-## Content rules
+When adding content to the site:
 
-- Lead with value and outcomes rather than lists of technologies.
-- Use technologies as evidence, not as the primary positioning.
-- Prefer concrete examples over generic claims.
-- Avoid skill percentage bars and subjective proficiency ratings.
-- Avoid describing the profile merely as a "generalist"; the differentiator is breadth applied to complex technology problems.
-- Keep the market category understandable while differentiating through the problem type and way of working.
-- Preserve existing post permalinks, category archives and tag archives.
-- Preserve the existing custom domain.
+- prefer concrete examples and outcomes over broad claims
+- explain why a piece of work mattered, not only which technology was used
+- use technology choices as supporting evidence rather than the main story
+- show cross-functional experience through examples rather than labels
+- avoid exaggerated personal-brand language, proficiency ratings and generic claims such as "fast learner"
+- keep the tone practical and technical
+- preserve existing blog URLs, category/tag archives and the custom domain
 
-## Messaging consistency
-
-Future implementation issues should use this document as the source of truth for positioning:
-
-- homepage redesign
-- Projects section
-- Experience page
-- About page and author profile
-- Writing/navigation and visual styling
-
-Individual pages can use shorter variants of the language, but they should reinforce the same story rather than invent separate positioning statements.
+This document is intended only as a reference for keeping the homepage, Experience, Projects and About pages consistent as they are added.
