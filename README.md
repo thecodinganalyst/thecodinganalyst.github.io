@@ -1,27 +1,34 @@
-# Minimal Mistakes remote theme starter
+# TheCodingAnalyst
 
-Click [**Use this template**](https://github.com/mmistakes/mm-github-pages-starter/generate) button above for the quickest method of getting started with the [Minimal Mistakes Jekyll theme](https://github.com/mmistakes/minimal-mistakes).
+Source for [TheCodingAnalyst](https://www.thecodinganalyst.com), the personal technical site and writing archive of Dennis Cai.
 
-Contains basic configuration to get you a site with:
+The site is built with Jekyll and the Minimal Mistakes theme and is hosted with GitHub Pages.
 
-- Sample posts.
-- Sample top navigation.
-- Sample author sidebar with social links.
-- Sample footer links.
-- Paginated home page.
-- Archive pages for posts grouped by year, category, and tag.
-- Sample about page.
-- Sample 404 page.
-- Site wide search.
+## Positioning
 
-Replace sample content with your own and [configure as necessary](https://mmistakes.github.io/minimal-mistakes/docs/configuration/).
+The site is being evolved from a blog-first site into a technical personal site centred on software engineering, business analysis, technical delivery and the improvement of complex, poorly understood systems.
 
----
+The positioning source of truth is documented in [docs/positioning.md](docs/positioning.md). Future homepage, Experience, Projects, About and Writing changes should use that document to keep the site's messaging consistent.
 
-## Troubleshooting
+## Content structure
 
-If you have a question about using Jekyll, start a discussion on the [Jekyll Forum](https://talk.jekyllrb.com/) or [StackOverflow](https://stackoverflow.com/questions/tagged/jekyll). Other resources:
+- `_posts/` — technical writing
+- `_pages/` — site pages and archives
+- `_data/navigation.yml` — primary navigation
+- `assets/` — images and other static assets
+- `docs/` — repository-level design and positioning documentation
 
-- [Ruby 101](https://jekyllrb.com/docs/ruby-101/)
-- [Setting up a Jekyll site with GitHub Pages](https://jekyllrb.com/docs/github-pages/)
-- [Configuring GitHub Metadata](https://github.com/jekyll/github-metadata/blob/master/docs/configuration.md#configuration) to work properly when developing locally and avoid `No GitHub API authentication could be found. Some fields may be missing or have incorrect data.` warnings.
+## Local development
+
+Install dependencies and run Jekyll locally:
+
+```bash
+bundle install
+bundle exec jekyll serve
+```
+
+When `_config.yml` changes, restart the local Jekyll server because configuration changes are not automatically reloaded.
+
+## Theme
+
+The site uses the [Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/) remote theme. Prefer small, maintainable Jekyll/SCSS customisations over replacing the site with a heavier frontend framework unless there is a clear requirement that the current stack cannot meet.
