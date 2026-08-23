@@ -16,8 +16,8 @@
 title: TheCodingAnalyst
 email:
 description: >-
-  Software engineering, business analysis and technical delivery focused on
-  turning complex, poorly understood systems into clear, maintainable solutions.
+  Notes and projects from a software engineer and technical lead with experience
+  across development, business analysis, delivery and IT operations.
 twitter_username:
 github_username: thecodinganalyst
 minimal_mistakes_skin: dirt
@@ -66,7 +66,7 @@ plugins:
 author:
   name   : "Dennis Cai"
   avatar : "/assets/images/bio-photo.jpg"
-  bio    : "Software Engineer & Technical Lead. Building simpler systems from complex problems."
+  bio    : "Software Engineer & Technical Lead"
   links:
     - label: "Website"
       icon: "fas fa-fw fa-link"
